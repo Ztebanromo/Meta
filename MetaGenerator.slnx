@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MetaGenerator.Api/MetaGenerator.Api.csproj" />
+    <Project Path="src/MetaGenerator.Application/MetaGenerator.Application.csproj" />
+    <Project Path="src/MetaGenerator.Domain/MetaGenerator.Domain.csproj" />
+    <Project Path="src/MetaGenerator.Infrastructure/MetaGenerator.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/MetaGenerator.Tests/">
+    <Project Path="src/MetaGenerator.Tests/MetaGenerator.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
